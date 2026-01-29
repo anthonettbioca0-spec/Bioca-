@@ -1,0 +1,129 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    background-color: #F3E9E0;
+    
+}
+
+/* Header */
+#sample {
+    background-image: url(j.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    font-display: block;
+    padding: 30px;
+}
+
+#sample h1, 
+#sample p {
+    position: relative; 
+    z-index: 1;
+    background-color: rgba(0, 0, 0, 0.5); 
+    color: white;
+    display: inline-block; 
+    padding: 5px 15px; 
+    border-radius: 5px; 
+    margin-bottom: 10px; 
+}
+
+
+.main-layout {
+    display: grid;
+    grid-template-columns: 3fr 1fr; 
+    gap: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+/* ================= */
+/* GALLERY */
+/* ================= */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Card */
+.card {
+    position: relative;
+    height: 250px;
+    background-color: black;
+    overflow: hidden;
+   
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 10px;
+    background: rgba(0,0,0,0.7);
+    color: rgb(237, 234, 234);
+    text-align: center;
+}
+
+/* ================= */
+/* SIDEBAR */
+/* ================= */
+
+.sidebar {
+    background-color: #575656;
+    padding: 20px;
+    border: 3px solid black;
+    height: 500px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar li {
+    background-color: #bebebe;
+    padding: 12px;
+    margin-bottom: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* ================= */
+/* FOOTER */
+/* ================= */
+
+.sample3 {
+    text-align: center;
+    font-size: 20px;
+    margin: 20px;
+}
+
+/* ================= */
+/* RESPONSIVE */
+/* ================= */
+
+@media (max-width: 900px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .main-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
